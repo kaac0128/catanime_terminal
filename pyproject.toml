@@ -1,0 +1,28 @@
+[build-system]
+ requires = ["setuptools>=68", "wheel"]
+ build-backend = "setuptools.build_meta"
+
+ [project]
+ name = "catanime-terminal"
+ version = "0.0.1"
+ description = "CatAnime Terminal (Rich + animeflvV2)"
+ readme = "README.md"
+ requires-python = ">=3.10"
+dependencies = [
+   "rich>=13.0",
+   "requests>=2.31",
+   "animeflvV2>=0.0.8",
+   "readchar>=4.0.0",
+   "cloudscraper>=1.2.71",
+]
+
+ [project.scripts]
+ catanime = "cli:main"
+ catanime-open = "cli:run_open"
+ catanime-install-ytdlp = "cli:install_ytdlp_cmd"
+
+ [tool.setuptools]
+ py-modules = ["main", "cli"]
+
+ [tool.setuptools.packages.find]
+ include = ["services*", "ui*"]

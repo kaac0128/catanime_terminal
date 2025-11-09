@@ -1,0 +1,6 @@
+# Dependencias de CatAnime Terminal
+rich>=13.0
+requests>=2.31
+animeflvV2>=0.0.8
+readchar>=4.0.0
+cloudscraper>=1.2.71
